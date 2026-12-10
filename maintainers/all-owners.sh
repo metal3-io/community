@@ -18,7 +18,6 @@ REPOS=(
     cluster-api-provider-metal3
     community
     ip-address-manager
-    ironic-hardware-inventory-recorder-image
     ironic-image
     ironic-ipa-downloader
     ironic-standalone-operator
